@@ -12,14 +12,14 @@ This project applies supervised machine learning to the classic Titanic dataset 
 
 ## Project Workflow
 1.  Data Cleaning
-      Dropped the `Cabin` column (high missing value rate)
-      Filled missing `Age` values with the median age
-      Filled missing `Embarked` values with `"U"` (Unknown)
+      Dropped the 'Cabin' column (high missing value rate)
+      Filled missing 'Age' values with the median age
+      Filled missing 'Embarked' values with '"U"' (Unknown)
 2.  Feature Engineering
-      One-hot encoded `Sex` and `Pclass` columns
-      Binned `Age` into decade-based categories (`0–10`, `10–20`, ..., `70–80`) and one-hot encoded the bins
-      Dropped `Name` and `Ticket` columns (non-informative for prediction)
-      Saved preprocessed data to `preprocessed\_titanic\_data.csv`
+      One-hot encoded 'Sex' and 'Pclass' columns
+      Binned 'Age' into decade-based categories '(0–10, 10–20, ..., 70–80)' and one-hot encoded the bins
+      Dropped 'Name' and 'Ticket' columns (non-informative for prediction)
+      Saved preprocessed data to 'preprocessed\_titanic\_data.csv'
 3.  Data Splitting
       The dataset is split into three sets:
       Training set (60%)
@@ -32,17 +32,17 @@ This project applies supervised machine learning to the classic Titanic dataset 
 6.  Final Testing
       The best-performing model (Gradient Boosting) is evaluated on the held-out test set.
 7.  Hyperparameter Tuning
-      Grid Search is applied to the SVM model to find the optimal `C`, `gamma`, and `kernel` parameters.
+      Grid Search is applied to the SVM model to find the optimal 'C', 'gamma', and 'kernel' parameters.
 
 ## Models Used                                             Model	Library 
                                                     
-Logistic Regression	                                     `sklearn.linear\_model`
-Decision Tree		                                         `sklearn.tree`
-Naive Bayes (Gaussian)		                               `sklearn.naive\_bayes`
-Support Vector Machine (SVM)		                         `sklearn.svm`
-Random Forest		                                         `sklearn.ensemble`
-Gradient Boosting		                                     `sklearn.ensemble`
-AdaBoost		                                             `sklearn.ensemble`
+Logistic Regression	                                     'sklearn.linear\_model'
+Decision Tree		                                         'sklearn.tree'
+Naive Bayes (Gaussian)		                               'sklearn.naive\_bayes'
+Support Vector Machine (SVM)		                         'sklearn.svm'
+Random Forest		                                         'sklearn.ensemble'
+Gradient Boosting		                                     'sklearn.ensemble'
+AdaBoost		                                             'sklearn.ensemble'
 
 ## Evaluation Metrics
 Accuracy — overall correctness of predictions
@@ -50,7 +50,7 @@ F1-Score — harmonic mean of precision and recall (useful for imbalanced classe
 Both metrics are computed on the validation set for all models, and on the test set for the final Gradient Boosting model.
 
 Hyperparameter Tuning
-Grid Search (`GridSearchCV`) is applied to the SVM model with the following search space:
+Grid Search ('GridSearchCV') is applied to the SVM model with the following search space:
 
 {
     'kernel': \['rbf'],
