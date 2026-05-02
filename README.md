@@ -64,9 +64,13 @@ The best estimator from the search is then evaluated on the validation set.
 
 titanic-survival-prediction/
 │
+
 ├── Titanic\_survival\_Proj.ipynb     # Main notebook
+
 ├── titanic.csv                       # Raw dataset (not included, download from Kaggle)
+
 ├── preprocessed\_titanic\_data.csv   # Generated after running the notebook
+
 └── README.md                         # Project documentation
 
  
